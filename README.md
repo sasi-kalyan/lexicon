@@ -7,3 +7,4 @@
 6. Notably - In Particular, escpecially
 7. Effective - Successfully producing some result or Intended result
 8. Eruptive - become active or eject lava, ash & gases
+9. Adapt - Making something for the new use / purpose, modify
