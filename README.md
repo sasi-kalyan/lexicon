@@ -8,3 +8,10 @@
 7. Effective - Successfully producing some result or Intended result
 8. Eruptive - become active or eject lava, ash & gases
 9. Adapt - Making something for the new use / purpose, modify
+10. Lofty - a quality of behaving better than other person.
+11. Virtue - Highly moral, goodness
+12. Deeds - An action that is performed intentionally or conciously.
+13. Discourse - Written or spoken communication or debate
+14. Ample - Enough or more than enough , plentiful
+15. Insist - demanding something forcefully
+16. 
