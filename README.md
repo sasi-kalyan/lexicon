@@ -15,4 +15,9 @@
 14. Ample - Enough or more than enough , plentiful
 15. Insist - demanding something forcefully
 16. Palpable - visible, noticeable
-17. 
+17. underscore - Highlight, mark
+18. avail - take an advantage of
+19. intrigued - have had intrest, fascinating
+20. battered - injured by repeated blows or punishment
+21. Wreaked - cause (a large amount of damage or harm)
+22. 
