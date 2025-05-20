@@ -14,4 +14,5 @@
 13. Discourse - Written or spoken communication or debate
 14. Ample - Enough or more than enough , plentiful
 15. Insist - demanding something forcefully
-16. 
+16. Palpable - visible, noticeable
+17. 
