@@ -20,4 +20,6 @@
 19. intrigued - have had intrest, fascinating
 20. battered - injured by repeated blows or punishment
 21. Wreaked - cause (a large amount of damage or harm)
-22. 
+22. garn - to gather or collect
+23. keen - showing eagerness or enthusiasm
+24. 
