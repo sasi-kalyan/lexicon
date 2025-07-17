@@ -22,4 +22,14 @@
 21. Wreaked - cause (a large amount of damage or harm)
 22. garn - to gather or collect
 23. keen - showing eagerness or enthusiasm
-24. 
+24. expedite - to happen something more quickly or make an action or process
+25. commence - to begin (operations)
+26. imminent - about to happen
+27. advise - offer suggesstion for the best course of action
+28. advice - guidance or recommendations
+29. robust - strong or healthy or vigorous
+30. mooted - raise an question or topic of discussion
+31. surplus - the amount of something left over when the requirements has been met.
+32. significantly - importantly or notably or outstanding
+33. prone - something experiencing unpleasent conditions
+34. 
