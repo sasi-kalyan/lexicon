@@ -32,4 +32,4 @@
 31. surplus - the amount of something left over when the requirements has been met.
 32. significantly - importantly or notably or outstanding
 33. prone - something experiencing unpleasent conditions
-34. 
+34. outreach - an effort to bring out the services
