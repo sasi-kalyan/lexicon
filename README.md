@@ -41,5 +41,5 @@
 40. projection - planned for future or calculated based on the info known already
 41. confronted - to-face somethig directly
 42. confrontation - a fight or argument or disagreement
-43. confine - to focus on topic or to limit to certain activity
+43. confine - limit or restricted or enclosed
 44. 
