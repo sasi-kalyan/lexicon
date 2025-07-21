@@ -33,3 +33,13 @@
 32. significantly - importantly or notably or outstanding
 33. prone - something experiencing unpleasent conditions
 34. outreach - an effort to bring out the services
+35. assurance - a promise
+36. emerged - to appear by coming out of somthing
+37. credible - able to believed or trusted
+38. vicious - something bad
+39. coalition - the joining of two political parties together or groups for particualr purpose
+40. projection - planned for future or calculated based on the info known already
+41. confronted - finds that diffucult or complex or to deal with something or threatning
+42. confrontation - a fight or argument
+43. confine - to focus on topic or to limit to certain activity
+44. 
