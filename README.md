@@ -42,4 +42,8 @@
 41. confronted - to-face somethig directly
 42. confrontation - a fight or argument or disagreement
 43. confine - limit or restricted or enclosed
-44. 
+44. emphasise - to show great attention towards something
+45. adjourned - pause or resting during the formal meeting
+46. adamant - unwilling to change opinion
+47. vigilance/vilant - to show great attention to something / always being careful to notice things
+48. 
