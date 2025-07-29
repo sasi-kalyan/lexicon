@@ -46,5 +46,13 @@
 45. adjourned - pause or resting during the formal meeting
 46. adamant - unwilling to change opinion
 47. vigilance/vilant - to show great attention to something / always being careful to notice things
-48. reminisce - to talk about the past experiences
-49. 
+48. reminiscence - to talk about the past experiences
+49. aegis - with support of someone or something
+50. nimble - quick or exact or thoughts
+51. bewildering - cofusing or difficult to understand
+52. dispense - to give out things
+53. kicked off - to begin or start something
+54. playing down - to lessen the effect or importance of someone or something.
+55. devastating - causing lot of damage
+56. contraction - the fact of something becoming smaller or shorter
+57. 
