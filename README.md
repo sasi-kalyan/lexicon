@@ -55,4 +55,4 @@
 54. playing down - to lessen the effect or importance of someone or something.
 55. devastating - causing lot of damage
 56. contraction - the fact of something becoming smaller or shorter
-57. 
+57. seems to be true based on wha is known or observed
