@@ -46,4 +46,5 @@
 45. adjourned - pause or resting during the formal meeting
 46. adamant - unwilling to change opinion
 47. vigilance/vilant - to show great attention to something / always being careful to notice things
-48. 
+48. reminisce - to talk about the past experiences
+49. 
