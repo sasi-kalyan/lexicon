@@ -56,3 +56,8 @@
 55. devastating - causing lot of damage
 56. contraction - the fact of something becoming smaller or shorter
 57. seems to be true based on wha is known or observed
+58. spaced out - lossing attention or mentally distracted, not paying attention, or lost in thought
+59. carefree - free from worries, stress, or responsibilities
+60. "flustered" - feeling nervous, confused, or overwhelmed
+61. nagging - repeatedly complaining, criticizing, or reminding someone
+62. 
