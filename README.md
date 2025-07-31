@@ -55,7 +55,7 @@
 54. playing down - to lessen the effect or importance of someone or something.
 55. devastating - causing lot of damage
 56. contraction - the fact of something becoming smaller or shorter
-57. seems to be true based on wha is known or observed
+57. apparently - seems to be true based on what is seen, heard, or understood
 58. spaced out - lossing attention or mentally distracted, not paying attention, or lost in thought
 59. carefree - free from worries, stress, or responsibilities
 60. "flustered" - feeling nervous, confused, or overwhelmed
