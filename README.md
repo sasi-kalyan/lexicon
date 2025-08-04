@@ -66,3 +66,5 @@
 65. suffice - to be enough
 66. dramatically - very sudden or noticeable, or full of action and excitement
 67. with all due respect - soften criticism or disagreement
+68. color me impressed - "I'm genuinely impressed!" or "Wow, that’s surprising in a good way!"
+69. 
