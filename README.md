@@ -60,4 +60,9 @@
 59. carefree - free from worries, stress, or responsibilities
 60. "flustered" - feeling nervous, confused, or overwhelmed
 61. nagging - repeatedly complaining, criticizing, or reminding someone
-62. 
+62. desperate - very serious / bad
+63. speculation- activity of guessing possible answers
+64. customary - usual
+65. suffice - to be enough
+66. dramatically - very sudden or noticeable, or full of action and excitement
+67. with all due respect - soften criticism or disagreement
