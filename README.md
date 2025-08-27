@@ -39,7 +39,7 @@
 38. vicious - something bad
 39. coalition - the joining of two political parties together or groups for particualr purpose
 40. projection - planned for future or calculated based on the info known already
-41. confronted - to-face somethig directly
+41. confront - to face, meet, or deal with a difficult situation or person
 42. confrontation - a fight or argument or disagreement
 43. confine - limit or restricted or enclosed
 44. emphasise - to show great attention towards something
