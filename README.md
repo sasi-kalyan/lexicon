@@ -68,4 +68,6 @@
 67. with all due respect - soften criticism or disagreement
 68. color me impressed - "I'm genuinely impressed!" or "Wow, that’s surprising in a good way!"
 69. filthy - very dirty or unpleasant
-70. 
+70. proactive - taking action to cause change
+71. revelation - a suprising or an un-known fact disclosed to the others
+72. 
