@@ -70,4 +70,10 @@
 69. filthy - very dirty or unpleasant
 70. proactive - taking action to cause change
 71. revelation - a suprising or an un-known fact disclosed to the others
-72. 
+72. sprawling - covered with large buildings across the large area
+73. precinct - area where vehicles are not allowed
+74. comprehensive - complete and including everhthing which is necessary
+75. exemption - special permission to do not pay or do nothing
+76. mitigate - to do something less harmful, unpleasent, or bad
+77. tranquility - a peaceful, calm state. without noise
+78. 
