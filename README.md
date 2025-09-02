@@ -76,4 +76,4 @@
 75. exemption - special permission to do not pay or do nothing
 76. mitigate - to do something less harmful, unpleasent, or bad
 77. tranquility - a peaceful, calm state. without noise
-78. 
+78. abandoned - left in particular place or condition or situtation
