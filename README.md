@@ -83,3 +83,11 @@
 82. wandering - walk slowly in relaxed way without any purpose or direction
 83. ousted - to force someone to leave the postion
 84. prevail - get conrol or influence
+85. delusional - believing the things that are not true
+86. offended - upset and angry, often because someone has been rude
+87. drift - moving slowly, with no control over the direction
+88. outperform - doing well in particular job or activity cmprd to others
+89. leverage - action or advantage of using
+90. inflammation - a red painful part swollen area on the body part
+91. essentially - relating to the most important characteristic or idea
+92. 
