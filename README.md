@@ -77,3 +77,7 @@
 76. mitigate - to do something less harmful, unpleasent, or bad
 77. tranquility - a peaceful, calm state. without noise
 78. abandoned - left in particular place or condition or situtation
+79. inception - beginning of activity or organization
+80. mired - facing diffult situatuons for longer period of time
+81. courtesy - polite behaviour
+82. 
