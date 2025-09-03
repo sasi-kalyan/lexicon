@@ -80,4 +80,6 @@
 79. inception - beginning of activity or organization
 80. mired - facing diffult situatuons for longer period of time
 81. courtesy - polite behaviour
-82. 
+82. wandering - walk slowly in relaxed way without any purpose or direction
+83. ousted - to force someone to leave the postion
+84. prevail - get conrol or influence
