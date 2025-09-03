@@ -91,4 +91,12 @@
 90. inflammation - a red painful part swollen area on the body part
 91. essentially - relating to the most important characteristic or idea
 92. skeptic - a person doubting the truths or beliefs or value of idea
-93. 
+93. anticipate - expect something
+94. accumulate - to get more and more of something
+95. disregard - fact that not showing care on something or no respect for something
+96. inevitable - certain to happen or unable to avoid it or prevent it.
+97. restraint - clam or extremely controlled behaviour
+98. deliberate - intentional or planned
+99. despise - to feel a strong dislike for someone because you feel that person is despereate or has no value
+100. despair - having no hope that you could do something in difficult situation
+101. mend - to repair something that is broken or damanged.
