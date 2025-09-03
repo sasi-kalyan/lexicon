@@ -90,4 +90,5 @@
 89. leverage - action or advantage of using
 90. inflammation - a red painful part swollen area on the body part
 91. essentially - relating to the most important characteristic or idea
-92. 
+92. skeptic - a person doubting the truths or beliefs or value of idea
+93. 
