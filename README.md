@@ -108,4 +108,4 @@
 107. solitude - a situation of being alone without other people
 108. mediocre - not very good; of only average standard
 109. impulsive - acting suddenly without thinking carefully about what might happen because of what you are doing
-110. hypothesis - the idea or explanation 
+110. hypothesis - the idea or explanation which is not yet ofclly proven.
