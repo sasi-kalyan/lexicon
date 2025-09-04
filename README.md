@@ -100,3 +100,12 @@
 99. despise - to feel a strong dislike for someone because you feel that person is despereate or has no value
 100. despair - having no hope that you could do something in difficult situation
 101. mend - to repair something that is broken or damanged.
+102. concealing - to prevent somthing to see or known about
+103. savage - extremely wild or violent person
+104. etiquette - a controlled behaviour when you are in social groups or social situations
+105. sabotage - the act of doing deliberate damage to the thigns/machienary/tools etc to prevent enimies use it or protest something
+106. chaos - a state of total confusion with no order
+107. solitude - a situation of being alone without other people
+108. mediocre - not very good; of only average standard
+109. impulsive - acting suddenly without thinking carefully about what might happen because of what you are doing
+110. hypothesis - the idea or explanation 
