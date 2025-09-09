@@ -109,3 +109,6 @@
 108. mediocre - not very good; of only average standard
 109. impulsive - acting suddenly without thinking carefully about what might happen because of what you are doing
 110. hypothesis - the idea or explanation which is not yet ofclly proven.
+111. protagonist - the main character in the play, film or book or manga.
+112. proactive - controlling the situation by making things happen rather than waiting for the things to happen and react to it.
+113. v  
