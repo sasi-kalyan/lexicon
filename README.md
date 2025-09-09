@@ -111,4 +111,8 @@
 110. hypothesis - the idea or explanation which is not yet ofclly proven.
 111. protagonist - the main character in the play, film or book or manga.
 112. proactive - controlling the situation by making things happen rather than waiting for the things to happen and react to it.
-113. v  
+113. dissent - he fact of having or expressing opinions that are different from those that are officially accepted
+114. genocide - a murder or large group/num of people
+115. relatively - to a fairly large degree, especially in comparison to something else
+116. ruminate - to think deeply about something.
+117. 
