@@ -115,4 +115,8 @@
 114. genocide - a murder or large group/num of people
 115. relatively - to a fairly large degree, especially in comparison to something else
 116. ruminate - to think deeply about something.
-117. 
+117. stringent - very strict that must me obeyed
+118. provisions - the act of supplying somebody with something that they need or want; something that is supplied
+119. abstain -  to choose not to use a vote, either in favour of or against something
+120. drammatic - sudden, very great and often surprising
+121. 
