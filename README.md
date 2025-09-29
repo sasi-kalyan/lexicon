@@ -119,4 +119,16 @@
 118. provisions - the act of supplying somebody with something that they need or want; something that is supplied
 119. abstain -  to choose not to use a vote, either in favour of or against something
 120. drammatic - sudden, very great and often surprising
-121. 
+121. bereaved - having lost a relative or close friend who has recently died
+122. incentive - something that encourages you to do something
+123. vernacular - the language spoken by ordinary people in a particular country or region
+124. peripheral  - not as important as the main aim, part, etc. of something
+125. jargon - words or expressions that are used by a particular profession or group of people, and are difficult for others to understand
+126. tragedy - a very sad event or situation, especially one that involves death
+127. rejoice - To express great happiness about something
+128. despite - that something happened or is true even though something else might have prevented it.
+129. pursuit - the act of looking for or trying to get something
+130. worthwhile - important, pleasant, interesting, etc.; worth spending time, money or effort on
+131. generous - giving or willing to give freely; given freely
+132. bedridden - having to stay in bed all the time because you are sick, injured or old
+133. 
