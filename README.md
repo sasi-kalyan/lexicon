@@ -131,4 +131,11 @@
 130. worthwhile - important, pleasant, interesting, etc.; worth spending time, money or effort on
 131. generous - giving or willing to give freely; given freely
 132. bedridden - having to stay in bed all the time because you are sick, injured or old
-133. 
+133. hasty - said, made or done very quickly, especially when this has bad results
+134. desist - to stop doing somethingt
+135. exhibit - to show something in a public place for people to enjoy or to give them information
+136. consequently - as a result; therefore
+137. tribulation - great trouble, difficulty or mental pain
+138. atrocity - a cruel and violent act, especially in a war
+139. contradiction - a lack of agreement between facts, opinions, actions, etc.
+140. 
