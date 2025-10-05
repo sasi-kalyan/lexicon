@@ -139,3 +139,16 @@
 138. atrocity - a cruel and violent act, especially in a war
 139. contradiction - a lack of agreement between facts, opinions, actions, etc.
 140. intensive - involving a lot of work or activity done in a short time
+141. rule out - exclude / rule somebody/something  out
+142. conservatice - opposed to great or sudden social change;
+143. subside - to become calmer, quieter or less intense
+144. durable - likely to last for a long time without breaking or getting weaker
+145. appeal  - a deeply felt request for money, help or information that is needed immediately
+146. pioneer -  a person who is the first to study and develop a particular area of knowledge, culture, etc. that other people then continue to develop
+147. irreparable - too bad or too serious to repair or put right
+148. utmost - greatest; most extreme
+149. anguished - showing severe physical or mental pain, difficulty or unhappiness
+150. hold up - to remain strong and working effectively
+151. fatally -in a way that causes or ends in death
+152. viable - that can be done; that will be successful
+153. 
