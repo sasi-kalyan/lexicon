@@ -138,4 +138,4 @@
 137. tribulation - great trouble, difficulty or mental pain
 138. atrocity - a cruel and violent act, especially in a war
 139. contradiction - a lack of agreement between facts, opinions, actions, etc.
-140. 
+140. intensive - involving a lot of work or activity done in a short time
