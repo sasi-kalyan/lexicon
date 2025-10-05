@@ -22,7 +22,7 @@
 21. Wreaked - cause (a large amount of damage or harm)
 22. garn - to gather or collect
 23. keen - showing eagerness or enthusiasm
-24. expedite - to happen something more quickly or make an action or process
+24. expedite - expedite something to make a process happen more quickly.
 25. commence - to begin (operations)
 26. imminent - about to happen
 27. advise - offer suggesstion for the best course of action
