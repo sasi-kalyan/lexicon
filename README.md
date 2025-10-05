@@ -73,7 +73,7 @@
 72. sprawling - covered with large buildings across the large area
 73. precinct - area where vehicles are not allowed
 74. comprehensive - complete and including everhthing which is necessary
-75. exemption - special permission to do not pay or do nothing
+75. exemption (from something) official permission not to do something or pay something
 76. mitigate - to do something less harmful, unpleasent, or bad
 77. tranquility - a peaceful, calm state. without noise
 78. abandoned - left in particular place or condition or situtation
