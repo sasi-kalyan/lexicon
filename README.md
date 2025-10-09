@@ -151,4 +151,6 @@
 150. hold up - to remain strong and working effectively
 151. fatally -in a way that causes or ends in death
 152. viable - that can be done; that will be successful
-153. 
+153. unparalleled - used to emphasize that something is bigger, better or worse than anything else like it
+154. delegation - a group of people who represent the views of an organization, a country, etc.
+155. subsequent  - happening or coming after something else
