@@ -154,3 +154,5 @@
 153. unparalleled - used to emphasize that something is bigger, better or worse than anything else like it
 154. delegation - a group of people who represent the views of an organization, a country, etc.
 155. subsequent  - happening or coming after something else
+156. substantial - large in amount, value or importance
+157. 
