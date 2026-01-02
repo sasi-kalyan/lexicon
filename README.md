@@ -155,4 +155,9 @@
 154. delegation - a group of people who represent the views of an organization, a country, etc.
 155. subsequent  - happening or coming after something else
 156. substantial - large in amount, value or importance
-157. 
+157. archetype - the most typical or perfect example of a particular kind of person or thing
+158. unwavering - not changing or becoming weaker in any way
+159. subverts - to challenge somebody’s ideas or expectations and make them consider the opposite
+160. agonizing- causing great pain, worry or difficulty
+161. flourish - o develop quickly and become successful or common
+162. obliterate - o remove all signs of something, either by destroying or covering it completely
