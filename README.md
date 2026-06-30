@@ -112,11 +112,11 @@
 111. protagonist - the main character in the play, film or book or manga.
 112. proactive - controlling the situation by making things happen rather than waiting for the things to happen and react to it.
 113. dissent - he fact of having or expressing opinions that are different from those that are officially accepted
-114. genocide - a murder or large group/num of people
+114. genocide - a murder or large group/num of people.
 115. relatively - to a fairly large degree, especially in comparison to something else
 116. ruminate - to think deeply about something.
 117. stringent - very strict that must me obeyed
-118. provisions - the act of supplying somebody with something that they need or want; something that is supplied
+118. provisions - the act of supplying somebody with something that they need or want; something that is supplied.
 119. abstain -  to choose not to use a vote, either in favour of or against something
 120. drammatic - sudden, very great and often surprising
 121. bereaved - having lost a relative or close friend who has recently died
@@ -126,7 +126,7 @@
 125. jargon - words or expressions that are used by a particular profession or group of people, and are difficult for others to understand
 126. tragedy - a very sad event or situation, especially one that involves death
 127. rejoice - To express great happiness about something
-128. despite - that something happened or is true even though something else might have prevented it.
+128. despite - something happened even though there was an obstacle, difficulty, or contrasting situation.
 129. pursuit - the act of looking for or trying to get something
 130. worthwhile - important, pleasant, interesting, etc.; worth spending time, money or effort on
 131. generous - giving or willing to give freely; given freely
