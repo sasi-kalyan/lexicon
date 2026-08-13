@@ -95,14 +95,14 @@
 94. accumulate - to get more and more of something
 95. disregard - fact that not showing care on something or no respect for something
 96. inevitable - certain to happen or unable to avoid it or prevent it.
-97. restraint - clam or extremely controlled behaviour
+97. restraint - clam or extremely controlled behavior
 98. deliberate - intentional or planned
-99. despise - to feel a strong dislike for someone because you feel that person is despereate or has no value
+99. despise - to feel a strong dislike for someone because you feel that person is desperate or has no value
 100. despair - having no hope that you could do something in difficult situation
-101. mend - to repair something that is broken or damanged.
-102. concealing - to prevent somthing to see or known about
+101. mend - to repair something that is broken or damaged.
+102. concealing - to prevent something to see or known about
 103. savage - extremely wild or violent person
-104. etiquette - a controlled behaviour when you are in social groups or social situations
+104. etiquette - a controlled behavior when you are in social groups or social situations
 105. sabotage - the act of doing deliberate damage to the thigns/machienary/tools etc to prevent enimies use it or protest something
 106. chaos - a state of total confusion with no order
 107. solitude - a situation of being alone without other people
@@ -117,12 +117,12 @@
 116. ruminate - to think deeply about something.
 117. stringent - very strict that must me obeyed
 118. provisions - the act of supplying somebody with something that they need or want; something that is supplied.
-119. abstain -  to choose not to use a vote, either in favour of or against something
-120. drammatic - sudden, very great and often surprising
+119. abstain - to choose not to use a vote, either in favour of or against something
+120. dramatic - sudden, very great and often surprising
 121. bereaved - having lost a relative or close friend who has recently died
 122. incentive - something that encourages you to do something
 123. vernacular - the language spoken by ordinary people in a particular country or region
-124. peripheral  - not as important as the main aim, part, etc. of something
+124. peripheral - not as important as the main aim, part, etc. of something
 125. jargon - words or expressions that are used by a particular profession or group of people, and are difficult for others to understand
 126. tragedy - a very sad event or situation, especially one that involves death
 127. rejoice - To express great happiness about something
@@ -132,19 +132,19 @@
 131. generous - giving or willing to give freely; given freely
 132. bedridden - having to stay in bed all the time because you are sick, injured or old
 133. hasty - said, made or done very quickly, especially when this has bad results
-134. desist - to stop doing somethingt
+134. desist - to stop doing something
 135. exhibit - to show something in a public place for people to enjoy or to give them information
 136. consequently - as a result; therefore
 137. tribulation - great trouble, difficulty or mental pain
 138. atrocity - a cruel and violent act, especially in a war
 139. contradiction - a lack of agreement between facts, opinions, actions, etc.
 140. intensive - involving a lot of work or activity done in a short time
-141. rule out - exclude / rule somebody/something  out
-142. conservatice - opposed to great or sudden social change;
+141. rule out - exclude / rule somebody/something out
+142. conservative - opposed to great or sudden social change;
 143. subside - to become calmer, quieter or less intense
 144. durable - likely to last for a long time without breaking or getting weaker
-145. appeal  - a deeply felt request for money, help or information that is needed immediately
-146. pioneer -  a person who is the first to study and develop a particular area of knowledge, culture, etc. that other people then continue to develop
+145. appeal - a deeply felt request for money, help or information that is needed immediately
+146. pioneer - a person who is the first to study and develop a particular area of knowledge, culture, etc. that other people then continue to develop
 147. irreparable - too bad or too serious to repair or put right
 148. utmost - greatest; most extreme
 149. anguished - showing severe physical or mental pain, difficulty or unhappiness
@@ -153,7 +153,7 @@
 152. viable - that can be done; that will be successful
 153. unparalleled - used to emphasize that something is bigger, better or worse than anything else like it
 154. delegation - a group of people who represent the views of an organization, a country, etc.
-155. subsequent  - happening or coming after something else
+155. subsequent - happening or coming after something else
 156. substantial - large in amount, value or importance
 157. archetype - the most typical or perfect example of a particular kind of person or thing
 158. unwavering - not changing or becoming weaker in any way
@@ -162,3 +162,5 @@
 161. flourish - o develop quickly and become successful or common
 162. obliterate - o remove all signs of something, either by destroying or covering it completely
 163. misconception - a belief or an idea that is not based on correct information, or that is not understood by people
+164. observant - good at noticing things around you
+165. millennial - connected with a period of a thousand years
