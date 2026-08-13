@@ -164,3 +164,6 @@
 163. misconception - a belief or an idea that is not based on correct information, or that is not understood by people
 164. observant - good at noticing things around you
 165. millennial - connected with a period of a thousand years
+166. adversity  - a difficult or unpleasant situation
+167. amateur -  doing something for pleasure or interest, not as a job
+168. 
