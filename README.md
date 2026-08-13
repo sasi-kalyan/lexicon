@@ -166,4 +166,11 @@
 165. millennial - connected with a period of a thousand years
 166. adversity  - a difficult or unpleasant situation
 167. amateur -  doing something for pleasure or interest, not as a job
-168. 
+168. proponent - a person who supports an idea or course of action
+169. implication -  a possible effect or result of an action or a decision
+170. prejudice - an unreasonable dislike of or preference for a person, group, custom, etc., especially when it is based on their race, religion, sex, etc.
+171. thus-fat - that indicates progress or extent up to the present moment.
+172. hypocrisy - behaviour that does not meet the moral standards or match the opinions that somebody claims to have
+173. symbiotic - used to describe a relationship between two different living creatures that live close together and depend on each other in particular ways, each getting particular benefits from the other
+174. engrossed - so interested or involved in something that you give it all your attention
+175. 
